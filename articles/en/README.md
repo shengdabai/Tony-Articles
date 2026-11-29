@@ -9,6 +9,7 @@ All English editions, ordered by publication date from newest to oldest.
 
 ## 2026-11
 
+- 2026-11-29 · [When Readers Start in the Middle of a Document](./2026-11-29-when-readers-enter-in-the-middle.md)
 - 2026-11-28 · [Cover One Source. Would You Still Go Ahead?](./2026-11-28-cover-one-source.md)
 - 2026-11-27 · [Two Indexes for the Same Pre-Meeting Briefing](./2026-11-27-two-indexes-for-one-meeting.md)
 - 2026-11-26 · [The Extra Sentence in the Simpler Version](./2026-11-26-plain-language-can-take-an-extra-sentence.md)
