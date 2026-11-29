@@ -667,6 +667,7 @@
 > 每天中午 12:00 自动整理过去 24 小时 AI 圈最值得关心的 6-8 条精选,面向 AI 工具、Agent、独立开发和自我进化系统,中英双语。
 > Curated daily at 12:00 — the 6-8 most signal-rich items from the past 24 hours of AI, with a focus on AI tooling, agents, independent builders, and self-evolving systems.
 
+- **2026-11-29** — [🇨🇳 中文 · AI 热点日报｜智能体断了怎么续，生成物还能不能改](ai-news/zh/2026-11-29-%E6%99%BA%E8%83%BD%E4%BD%93%E6%81%A2%E5%A4%8D%E4%B8%8E%E5%8F%AF%E7%BC%96%E8%BE%91%E4%BA%A4%E4%BB%98.md)  ·  [🇬🇧 English · Daily AI Brief | Can Agents Pick Up Where They Left Off? Can We Edit What They Make?](ai-news/en/2026-11-29-agent-recovery-and-editable-outputs.md)
 - **2026-11-28** — [🇨🇳 中文 · AI 热点日报｜智能体的备份缺口与 AI 基建融资风险](ai-news/zh/2026-11-28-AI%E5%9C%88%E8%BF%87%E5%8E%BB24%E5%B0%8F%E6%97%B6.md)  ·  [🇬🇧 English · Daily AI News | Agent Backup Gaps and AI Infrastructure Financing Risks](ai-news/en/2026-11-28-ai-news-daily.md)
 - **2026-11-27** — [🇨🇳 中文 · AI 热点日报｜算力出货、数据规则与创作工具](ai-news/zh/2026-11-27-AI%E5%9C%88%E8%BF%87%E5%8E%BB24%E5%B0%8F%E6%97%B6.md)  ·  [🇬🇧 English · AI News Digest | Chip Shipments, Data Rules, and Creative Tools](ai-news/en/2026-11-27-ai-news-daily.md)
 - **2026-11-26** — [🇨🇳 中文 · AI 热点日报｜私密聊天数据、模型安全与智能体授权](ai-news/zh/2026-11-26-AI%E5%9C%88%E8%BF%87%E5%8E%BB24%E5%B0%8F%E6%97%B6.md)  ·  [🇬🇧 English · AI News Digest | Private Chats, Model Safety, and Agent Permissions](ai-news/en/2026-11-26-ai-news-daily.md)
@@ -680,7 +681,6 @@
 - **2026-11-18** — [🇨🇳 中文 · AI 热点日报｜2026 年 11 月 18 日](ai-news/zh/2026-11-18-AI%E5%9C%88%E8%BF%87%E5%8E%BB24%E5%B0%8F%E6%97%B6.md)  ·  [🇬🇧 English · AI News Digest | November 18, 2026](ai-news/en/2026-11-18-ai-news-daily.md)
 - **2026-11-17** — [🇨🇳 中文 · AI 热点日报｜2026 年 11 月 17 日](ai-news/zh/2026-11-17-AI%E5%9C%88%E8%BF%87%E5%8E%BB24%E5%B0%8F%E6%97%B6.md)  ·  [🇬🇧 English · AI News Digest | November 17, 2026](ai-news/en/2026-11-17-ai-news-daily.md)
 - **2026-11-16** — [🇨🇳 中文 · AI 热点日报：模型、健康研究与就业](ai-news/zh/2026-11-16-AI%E5%9C%88%E8%BF%87%E5%8E%BB24%E5%B0%8F%E6%97%B6.md)  ·  [🇬🇧 English · AI News Digest: Models, Health Research and Work](ai-news/en/2026-11-16-ai-news-daily.md)
-- **2026-11-15** — [🇨🇳 中文 · AI 热点日报](ai-news/zh/2026-11-15-AI%E5%9C%88%E8%BF%87%E5%8E%BB24%E5%B0%8F%E6%97%B6.md)  ·  [🇬🇧 English · AI News Digest](ai-news/en/2026-11-15-ai-news-daily.md)
 
 ---
 
