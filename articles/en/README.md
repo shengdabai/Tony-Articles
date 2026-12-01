@@ -7,6 +7,10 @@ All English editions, ordered by publication date from newest to oldest.
 ---
 
 
+## 2026-12
+
+- 2026-12-01 · [Four Hours Between Two Practice Sessions](./2026-12-01-the-time-between-two-practice-sessions.md)
+
 ## 2026-11
 
 - 2026-11-30 · [Who or What Is the Subject of “Don’t Know Yet”?](./2026-11-30-who-does-not-know-yet.md)
