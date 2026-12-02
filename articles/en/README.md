@@ -9,6 +9,7 @@ All English editions, ordered by publication date from newest to oldest.
 
 ## 2026-12
 
+- 2026-12-02 · [Bold Type Can Set the Question Too](./2026-12-02-bold-type-can-set-the-question.md)
 - 2026-12-01 · [Four Hours Between Two Practice Sessions](./2026-12-01-the-time-between-two-practice-sessions.md)
 
 ## 2026-11
