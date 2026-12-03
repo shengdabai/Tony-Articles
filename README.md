@@ -747,8 +747,8 @@
 
 ### 怎么跟我互动
 
-- ⭐ **Star** 一下这个仓库,新文章会更稳定地推到你的 GitHub 主页
-- 👀 点 **Watch → Custom → Releases**(我会定期发月度精选 Release)
+- ⭐ **Star** 可以收藏这个仓库。新文章请查看上方的语言索引或[提交记录](https://github.com/shengdabai/Tony-Articles/commits/main)。
+- 📅 想按年份回看，使用下方的年份导航。文章索引不会通过 GitHub Releases 更新。
 - 💬 在 [Issues](https://github.com/shengdabai/Tony-Articles/issues) 里告诉我你想看什么主题
 - 🌐 逛我的[**知识花园**](https://notes.zturnsgo.com/),看原始笔记
 - 📚 按时间翻阅[全部中文文章](articles/zh/README.md)，共 644 篇
@@ -819,8 +819,8 @@ The whole pipeline runs automatically once a day at noon (China time), and pushe
 
 ### How to Engage
 
-- ⭐ **Star** the repo — new pieces show up more reliably on your GitHub home
-- 👀 Watch → Custom → **Releases** (monthly best-of as Releases)
+- ⭐ **Star** the repo to bookmark it. Find new pieces in the language indexes above or in the [commit history](https://github.com/shengdabai/Tony-Articles/commits/main).
+- 📅 Use the year links below to browse earlier pieces. The article indexes are not updated through GitHub Releases.
 - 💬 [Open an Issue](https://github.com/shengdabai/Tony-Articles/issues) to suggest a topic
 - 🌐 Browse my [**Notes Garden**](https://notes.zturnsgo.com/) for the raw material
 - 📚 Browse [all English articles, newest first](articles/en/README.md) — 644 pieces
