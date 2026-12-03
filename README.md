@@ -670,6 +670,7 @@
 > 每天中午 12:00 自动整理过去 24 小时 AI 圈最值得关心的 6-8 条精选,面向 AI 工具、Agent、独立开发和自我进化系统,中英双语。
 > Curated daily at 12:00 — the 6-8 most signal-rich items from the past 24 hours of AI, with a focus on AI tooling, agents, independent builders, and self-evolving systems.
 
+- **2026-12-03** — [🇨🇳 中文 · AI 热点日报｜Gemini 4 Live 开始推送，Mistral 上线内容标记](ai-news/zh/2026-12-03-AI%E5%9C%88%E8%BF%87%E5%8E%BB24%E5%B0%8F%E6%97%B6.md)  ·  [🇬🇧 English · AI News Digest | Gemini 4 Live Begins Rolling Out and Mistral Adds Content Marking](ai-news/en/2026-12-03-ai-news-daily.md)
 - **2026-12-02** — [🇨🇳 中文 · AI 热点日报｜开放权重模型、推理成本与数据去向](ai-news/zh/2026-12-02-AI%E5%9C%88%E8%BF%87%E5%8E%BB24%E5%B0%8F%E6%97%B6.md)  ·  [🇬🇧 English · AI News Digest | Open Weights, Inference Costs, and What Happens to User Data](ai-news/en/2026-12-02-ai-news-daily.md)
 - **2026-12-01** — [🇨🇳 中文 · AI 热点日报｜多模态模型、代码审查与前沿 AI 治理](ai-news/zh/2026-12-01-AI%E5%9C%88%E8%BF%87%E5%8E%BB24%E5%B0%8F%E6%97%B6.md)  ·  [🇬🇧 English · AI News Digest | Multimodal Models, Code Review, and Frontier AI Governance](ai-news/en/2026-12-01-ai-news-daily.md)
 - **2026-11-30** — [🇨🇳 中文 · AI 热点日报｜语音助手、学校评估与设备交期](ai-news/zh/2026-11-30-AI%E5%9C%88%E8%BF%87%E5%8E%BB24%E5%B0%8F%E6%97%B6.md)  ·  [🇬🇧 English · AI Daily Briefing | Voice Assistants, School Assessment, and Equipment Lead Times](ai-news/en/2026-11-30-ai-news-daily.md)
@@ -683,7 +684,6 @@
 - **2026-11-22** — [🇨🇳 中文 · AI 热点日报｜推理数据、本地模型与芯片验证](ai-news/zh/2026-11-22-AI%E5%9C%88%E8%BF%87%E5%8E%BB24%E5%B0%8F%E6%97%B6.md)  ·  [🇬🇧 English · AI News Digest | Inference Privacy, Local Models, and GPU Verification](ai-news/en/2026-11-22-ai-news-daily.md)
 - **2026-11-21** — [🇨🇳 中文 · AI 热点日报｜Anthropic 上市次日回落，ChatGPT 推出 Space](ai-news/zh/2026-11-21-AI%E5%9C%88%E8%BF%87%E5%8E%BB24%E5%B0%8F%E6%97%B6.md)  ·  [🇬🇧 English · AI News Digest | Anthropic shares fall and ChatGPT introduces Space](ai-news/en/2026-11-21-ai-news-daily.md)
 - **2026-11-20** — [🇨🇳 中文 · AI 热点日报｜Anthropic 上市，混元 Hy4 开源](ai-news/zh/2026-11-20-AI%E5%9C%88%E8%BF%87%E5%8E%BB24%E5%B0%8F%E6%97%B6.md)  ·  [🇬🇧 English · AI Daily Brief | Anthropic goes public and Tencent releases Hy4](ai-news/en/2026-11-20-ai-news-daily.md)
-- **2026-11-19** — [🇨🇳 中文 · AI 热点日报｜新模型上线，智能体可靠性仍因任务而异](ai-news/zh/2026-11-19-AI%E5%9C%88%E8%BF%87%E5%8E%BB24%E5%B0%8F%E6%97%B6.md)  ·  [🇬🇧 English · AI News Digest | New models arrive as agent reliability varies by task](ai-news/en/2026-11-19-ai-news-daily.md)
 
 ---
 
