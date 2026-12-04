@@ -671,6 +671,7 @@
 > 每天中午 12:00 自动整理过去 24 小时 AI 圈最值得关心的 6-8 条精选,面向 AI 工具、Agent、独立开发和自我进化系统,中英双语。
 > Curated daily at 12:00 — the 6-8 most signal-rich items from the past 24 hours of AI, with a focus on AI tooling, agents, independent builders, and self-evolving systems.
 
+- **2026-12-04** — [🇨🇳 中文 · AI 热点日报｜开放模型与智能体评测](ai-news/zh/2026-12-04-AI%E5%9C%88%E8%BF%87%E5%8E%BB24%E5%B0%8F%E6%97%B6.md)  ·  [🇬🇧 English · AI News Digest | Open Models and Agent Evaluation](ai-news/en/2026-12-04-ai-news-daily.md)
 - **2026-12-03** — [🇨🇳 中文 · AI 热点日报｜Gemini 4 Live 开始推送，Mistral 上线内容标记](ai-news/zh/2026-12-03-AI%E5%9C%88%E8%BF%87%E5%8E%BB24%E5%B0%8F%E6%97%B6.md)  ·  [🇬🇧 English · AI News Digest | Gemini 4 Live Begins Rolling Out and Mistral Adds Content Marking](ai-news/en/2026-12-03-ai-news-daily.md)
 - **2026-12-02** — [🇨🇳 中文 · AI 热点日报｜开放权重模型、推理成本与数据去向](ai-news/zh/2026-12-02-AI%E5%9C%88%E8%BF%87%E5%8E%BB24%E5%B0%8F%E6%97%B6.md)  ·  [🇬🇧 English · AI News Digest | Open Weights, Inference Costs, and What Happens to User Data](ai-news/en/2026-12-02-ai-news-daily.md)
 - **2026-12-01** — [🇨🇳 中文 · AI 热点日报｜多模态模型、代码审查与前沿 AI 治理](ai-news/zh/2026-12-01-AI%E5%9C%88%E8%BF%87%E5%8E%BB24%E5%B0%8F%E6%97%B6.md)  ·  [🇬🇧 English · AI News Digest | Multimodal Models, Code Review, and Frontier AI Governance](ai-news/en/2026-12-01-ai-news-daily.md)
@@ -684,7 +685,6 @@
 - **2026-11-23** — [🇨🇳 中文 · AI 热点日报｜形式化证明、智能体评测与医疗模型开源](ai-news/zh/2026-11-23-AI%E5%9C%88%E8%BF%87%E5%8E%BB24%E5%B0%8F%E6%97%B6.md)  ·  [🇬🇧 English · Daily AI News | Proof Checking, Agent Evaluations, and Open Medical Models](ai-news/en/2026-11-23-ai-news-daily.md)
 - **2026-11-22** — [🇨🇳 中文 · AI 热点日报｜推理数据、本地模型与芯片验证](ai-news/zh/2026-11-22-AI%E5%9C%88%E8%BF%87%E5%8E%BB24%E5%B0%8F%E6%97%B6.md)  ·  [🇬🇧 English · AI News Digest | Inference Privacy, Local Models, and GPU Verification](ai-news/en/2026-11-22-ai-news-daily.md)
 - **2026-11-21** — [🇨🇳 中文 · AI 热点日报｜Anthropic 上市次日回落，ChatGPT 推出 Space](ai-news/zh/2026-11-21-AI%E5%9C%88%E8%BF%87%E5%8E%BB24%E5%B0%8F%E6%97%B6.md)  ·  [🇬🇧 English · AI News Digest | Anthropic shares fall and ChatGPT introduces Space](ai-news/en/2026-11-21-ai-news-daily.md)
-- **2026-11-20** — [🇨🇳 中文 · AI 热点日报｜Anthropic 上市，混元 Hy4 开源](ai-news/zh/2026-11-20-AI%E5%9C%88%E8%BF%87%E5%8E%BB24%E5%B0%8F%E6%97%B6.md)  ·  [🇬🇧 English · AI Daily Brief | Anthropic goes public and Tencent releases Hy4](ai-news/en/2026-11-20-ai-news-daily.md)
 
 ---
 
@@ -747,8 +747,8 @@
 
 ### 怎么跟我互动
 
-- ⭐ **Star** 可以收藏这个仓库。新文章请查看上方的语言索引或[提交记录](https://github.com/shengdabai/Tony-Articles/commits/main)。
-- 📅 想按年份回看，使用下方的年份导航。文章索引不会通过 GitHub Releases 更新。
+- ⭐ **Star** 一下这个仓库,新文章会更稳定地推到你的 GitHub 主页
+- 👀 点 **Watch → Custom → Releases**(我会定期发月度精选 Release)
 - 💬 在 [Issues](https://github.com/shengdabai/Tony-Articles/issues) 里告诉我你想看什么主题
 - 🌐 逛我的[**知识花园**](https://notes.zturnsgo.com/),看原始笔记
 - 📚 按时间翻阅[全部中文文章](articles/zh/README.md)，共 644 篇
@@ -819,8 +819,8 @@ The whole pipeline runs automatically once a day at noon (China time), and pushe
 
 ### How to Engage
 
-- ⭐ **Star** the repo to bookmark it. Find new pieces in the language indexes above or in the [commit history](https://github.com/shengdabai/Tony-Articles/commits/main).
-- 📅 Use the year links below to browse earlier pieces. The article indexes are not updated through GitHub Releases.
+- ⭐ **Star** the repo — new pieces show up more reliably on your GitHub home
+- 👀 Watch → Custom → **Releases** (monthly best-of as Releases)
 - 💬 [Open an Issue](https://github.com/shengdabai/Tony-Articles/issues) to suggest a topic
 - 🌐 Browse my [**Notes Garden**](https://notes.zturnsgo.com/) for the raw material
 - 📚 Browse [all English articles, newest first](articles/en/README.md) — 644 pieces
