@@ -9,6 +9,7 @@ All English editions, ordered by publication date from newest to oldest.
 
 ## 2026-12
 
+- 2026-12-05 · [The Old Instruction in the Tracker](./2026-12-05-the-old-instruction-in-the-overview.md)
 - 2026-12-04 · [Moving a Subheading Up Can Send Readers to the Wrong Rule](./2026-12-04-when-a-heading-widens-a-rule.md)
 - 2026-12-03 · [Several Checklists, One Trip](./2026-12-03-one-trip-across-several-checklists.md)
 - 2026-12-02 · [Bold Type Can Set the Question Too](./2026-12-02-bold-type-can-set-the-question.md)
