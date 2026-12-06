@@ -673,6 +673,7 @@
 > 每天中午 12:00 自动整理过去 24 小时 AI 圈最值得关心的 6-8 条精选,面向 AI 工具、Agent、独立开发和自我进化系统,中英双语。
 > Curated daily at 12:00 — the 6-8 most signal-rich items from the past 24 hours of AI, with a focus on AI tooling, agents, independent builders, and self-evolving systems.
 
+- **2026-12-06** — [🇨🇳 中文 · AI 热点日报｜密码学迁移、音乐分成与智能体工具](ai-news/zh/2026-12-06-AI%E5%9C%88%E8%BF%87%E5%8E%BB24%E5%B0%8F%E6%97%B6.md)  ·  [🇬🇧 English · AI News Digest | Cryptography, Music Payouts, and Agent Tools](ai-news/en/2026-12-06-ai-news-daily.md)
 - **2026-12-05** — [🇨🇳 中文 · AI 热点日报｜模型发布、本地工作流与政府采购](ai-news/zh/2026-12-05-AI%E5%9C%88%E8%BF%87%E5%8E%BB24%E5%B0%8F%E6%97%B6.md)  ·  [🇬🇧 English · AI Daily Digest | Model Releases, Desktop Workflows, and Government Procurement](ai-news/en/2026-12-05-ai-news-daily.md)
 - **2026-12-04** — [🇨🇳 中文 · AI 热点日报｜开放模型与智能体评测](ai-news/zh/2026-12-04-AI%E5%9C%88%E8%BF%87%E5%8E%BB24%E5%B0%8F%E6%97%B6.md)  ·  [🇬🇧 English · AI News Digest | Open Models and Agent Evaluation](ai-news/en/2026-12-04-ai-news-daily.md)
 - **2026-12-03** — [🇨🇳 中文 · AI 热点日报｜Gemini 4 Live 开始推送，Mistral 上线内容标记](ai-news/zh/2026-12-03-AI%E5%9C%88%E8%BF%87%E5%8E%BB24%E5%B0%8F%E6%97%B6.md)  ·  [🇬🇧 English · AI News Digest | Gemini 4 Live Begins Rolling Out and Mistral Adds Content Marking](ai-news/en/2026-12-03-ai-news-daily.md)
@@ -686,7 +687,6 @@
 - **2026-11-25** — [🇨🇳 中文 · AI 热点日报｜办公连接器、智能体权限与推理成本](ai-news/zh/2026-11-25-AI%E5%9C%88%E8%BF%87%E5%8E%BB24%E5%B0%8F%E6%97%B6.md)  ·  [🇬🇧 English · AI News Digest | Workspace Connectors, Agent Permissions, and Model Costs](ai-news/en/2026-11-25-ai-news-daily.md)
 - **2026-11-24** — [🇨🇳 中文 · AI 热点日报｜日常助手更新，量子算法引入形式化验证](ai-news/zh/2026-11-24-AI%E5%9C%88%E8%BF%87%E5%8E%BB24%E5%B0%8F%E6%97%B6.md)  ·  [🇬🇧 English · AI News Digest | Assistant Updates and Machine-Checked Quantum Circuits](ai-news/en/2026-11-24-ai-news-daily.md)
 - **2026-11-23** — [🇨🇳 中文 · AI 热点日报｜形式化证明、智能体评测与医疗模型开源](ai-news/zh/2026-11-23-AI%E5%9C%88%E8%BF%87%E5%8E%BB24%E5%B0%8F%E6%97%B6.md)  ·  [🇬🇧 English · Daily AI News | Proof Checking, Agent Evaluations, and Open Medical Models](ai-news/en/2026-11-23-ai-news-daily.md)
-- **2026-11-22** — [🇨🇳 中文 · AI 热点日报｜推理数据、本地模型与芯片验证](ai-news/zh/2026-11-22-AI%E5%9C%88%E8%BF%87%E5%8E%BB24%E5%B0%8F%E6%97%B6.md)  ·  [🇬🇧 English · AI News Digest | Inference Privacy, Local Models, and GPU Verification](ai-news/en/2026-11-22-ai-news-daily.md)
 
 ---
 
