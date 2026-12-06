@@ -9,6 +9,7 @@ All English editions, ordered by publication date from newest to oldest.
 
 ## 2026-12
 
+- 2026-12-06 · [The Technique an Outline Leaves Out](./2026-12-06-the-skill-an-outline-leaves-out.md)
 - 2026-12-05 · [The Old Instruction in the Tracker](./2026-12-05-the-old-instruction-in-the-overview.md)
 - 2026-12-04 · [Moving a Subheading Up Can Send Readers to the Wrong Rule](./2026-12-04-when-a-heading-widens-a-rule.md)
 - 2026-12-03 · [Several Checklists, One Trip](./2026-12-03-one-trip-across-several-checklists.md)
