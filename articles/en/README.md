@@ -9,6 +9,7 @@ All English editions, ordered by publication date from newest to oldest.
 
 ## 2026-12
 
+- 2026-12-09 · [The Side Effects of Acceptance Testing](./2026-12-09-what-the-test-changes.md)
 - 2026-12-08 · [Who Has to Show We Can Let Go Now?](./2026-12-08-who-has-to-show-its-ready-to-run.md)
 - 2026-12-07 · [A Diagram You Can Use on the Spot](./2026-12-07-a-diagram-you-can-check-against.md)
 - 2026-12-06 · [The Technique an Outline Leaves Out](./2026-12-06-the-skill-an-outline-leaves-out.md)
