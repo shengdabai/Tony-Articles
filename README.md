@@ -679,6 +679,7 @@
 > 每天中午 12:00 自动整理过去 24 小时 AI 圈最值得关心的 6-8 条精选,面向 AI 工具、Agent、独立开发和自我进化系统,中英双语。
 > Curated daily at 12:00 — the 6-8 most signal-rich items from the past 24 hours of AI, with a focus on AI tooling, agents, independent builders, and self-evolving systems.
 
+- **2026-12-12** — [🇨🇳 中文 · AI 热点日报｜GPT-6.3 Astra 开始推送，Meta 发布长周期智能体评测](ai-news/zh/2026-12-12-AI%E5%9C%88%E8%BF%87%E5%8E%BB24%E5%B0%8F%E6%97%B6.md)  ·  [🇬🇧 English · AI Daily Briefing | GPT-6.3 Astra Begins Rolling Out and Meta Tests Long-Horizon Agents](ai-news/en/2026-12-12-ai-news-daily.md)
 - **2026-12-11** — [🇨🇳 中文 · AI 热点日报｜Gemini 眼镜开售，英国法院裁定模型权重案](ai-news/zh/2026-12-11-AI%E5%9C%88%E8%BF%87%E5%8E%BB24%E5%B0%8F%E6%97%B6.md)  ·  [🇬🇧 English · AI Daily Digest | Gemini glasses go on sale and UK court rules on model weights](ai-news/en/2026-12-11-ai-news-daily.md)
 - **2026-12-10** — [🇨🇳 中文 · AI 热点日报｜Gemini 4 编程试点、Midjourney V9 与数据中心用水](ai-news/zh/2026-12-10-AI%E5%9C%88%E8%BF%87%E5%8E%BB24%E5%B0%8F%E6%97%B6.md)  ·  [🇬🇧 English · AI News Digest | Gemini 4 coding pilot, Midjourney V9, and data center water use](ai-news/en/2026-12-10-ai-news-daily.md)
 - **2026-12-09** — [🇨🇳 中文 · AI 热点日报｜谷歌推出 Nano Banana 3，开发工具比拼任务成本](ai-news/zh/2026-12-09-AI%E5%9C%88%E8%BF%87%E5%8E%BB24%E5%B0%8F%E6%97%B6.md)  ·  [🇬🇧 English · AI Daily Digest | Google launches Nano Banana 3 as developer tools compete on cost per task](ai-news/en/2026-12-09-ai-news-daily.md)
@@ -692,7 +693,6 @@
 - **2026-12-01** — [🇨🇳 中文 · AI 热点日报｜多模态模型、代码审查与前沿 AI 治理](ai-news/zh/2026-12-01-AI%E5%9C%88%E8%BF%87%E5%8E%BB24%E5%B0%8F%E6%97%B6.md)  ·  [🇬🇧 English · AI News Digest | Multimodal Models, Code Review, and Frontier AI Governance](ai-news/en/2026-12-01-ai-news-daily.md)
 - **2026-11-30** — [🇨🇳 中文 · AI 热点日报｜语音助手、学校评估与设备交期](ai-news/zh/2026-11-30-AI%E5%9C%88%E8%BF%87%E5%8E%BB24%E5%B0%8F%E6%97%B6.md)  ·  [🇬🇧 English · AI Daily Briefing | Voice Assistants, School Assessment, and Equipment Lead Times](ai-news/en/2026-11-30-ai-news-daily.md)
 - **2026-11-29** — [🇨🇳 中文 · AI 热点日报｜智能体断了怎么续，生成物还能不能改](ai-news/zh/2026-11-29-%E6%99%BA%E8%83%BD%E4%BD%93%E6%81%A2%E5%A4%8D%E4%B8%8E%E5%8F%AF%E7%BC%96%E8%BE%91%E4%BA%A4%E4%BB%98.md)  ·  [🇬🇧 English · Daily AI Brief | Can Agents Pick Up Where They Left Off? Can We Edit What They Make?](ai-news/en/2026-11-29-agent-recovery-and-editable-outputs.md)
-- **2026-11-28** — [🇨🇳 中文 · AI 热点日报｜智能体的备份缺口与 AI 基建融资风险](ai-news/zh/2026-11-28-AI%E5%9C%88%E8%BF%87%E5%8E%BB24%E5%B0%8F%E6%97%B6.md)  ·  [🇬🇧 English · Daily AI News | Agent Backup Gaps and AI Infrastructure Financing Risks](ai-news/en/2026-11-28-ai-news-daily.md)
 
 ---
 
