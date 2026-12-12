@@ -9,6 +9,7 @@ All English editions, ordered by publication date from newest to oldest.
 
 ## 2026-12
 
+- 2026-12-12 · [Does the New Signup Survive a Rollback?](./2026-12-12-what-rollback-should-keep.md)
 - 2026-12-11 · [When the Pass Mark Moves](./2026-12-11-when-the-pass-mark-moves.md)
 - 2026-12-10 · [An Outage Has Two Dates](./2026-12-10-the-date-a-bug-was-introduced.md)
 - 2026-12-09 · [The Side Effects of Acceptance Testing](./2026-12-09-what-the-test-changes.md)
