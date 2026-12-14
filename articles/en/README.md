@@ -9,6 +9,7 @@ All English editions, ordered by publication date from newest to oldest.
 
 ## 2026-12
 
+- 2026-12-14 · [Who Pays for Playing It Safe?](./2026-12-14-who-pays-for-playing-it-safe.md)
 - 2026-12-13 · [You Don’t Need a Bell to Ask for Help](./2026-12-13-ask-for-help-without-a-countdown.md)
 - 2026-12-12 · [Does the New Signup Survive a Rollback?](./2026-12-12-what-rollback-should-keep.md)
 - 2026-12-11 · [When the Pass Mark Moves](./2026-12-11-when-the-pass-mark-moves.md)
