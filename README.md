@@ -683,6 +683,7 @@
 > 每天中午 12:00 自动整理过去 24 小时 AI 圈最值得关心的 6-8 条精选,面向 AI 工具、Agent、独立开发和自我进化系统,中英双语。
 > Curated daily at 12:00 — the 6-8 most signal-rich items from the past 24 hours of AI, with a focus on AI tooling, agents, independent builders, and self-evolving systems.
 
+- **2026-12-15** — [🇨🇳 中文 · AI 热点日报｜千问接入 Siri，ChatGPT 合并 Chat 与 Work](ai-news/zh/2026-12-15-AI%E5%9C%88%E8%BF%87%E5%8E%BB24%E5%B0%8F%E6%97%B6.md)  ·  [🇬🇧 English · AI News Digest | Qwen comes to Siri as ChatGPT merges Chat and Work](ai-news/en/2026-12-15-ai-news-daily.md)
 - **2026-12-14** — [🇨🇳 中文 · AI 热点日报｜视频生成、长上下文与工具可靠性](ai-news/zh/2026-12-14-AI%E5%9C%88%E8%BF%87%E5%8E%BB24%E5%B0%8F%E6%97%B6.md)  ·  [🇬🇧 English · AI Daily Digest | Video Generation, Long Context, and Tool Reliability](ai-news/en/2026-12-14-ai-news-daily.md)
 - **2026-12-13** — [🇨🇳 中文 · AI 热点日报｜GPT-6.3 Astra、智能体榜单与 Claude Code 教学模式](ai-news/zh/2026-12-13-AI%E5%9C%88%E8%BF%87%E5%8E%BB24%E5%B0%8F%E6%97%B6.md)  ·  [🇬🇧 English · AI News Digest | GPT-6.3 Astra, Agent Rankings, and Hands-On Coding](ai-news/en/2026-12-13-ai-news-daily.md)
 - **2026-12-12** — [🇨🇳 中文 · AI 热点日报｜GPT-6.3 Astra 开始推送，Meta 发布长周期智能体评测](ai-news/zh/2026-12-12-AI%E5%9C%88%E8%BF%87%E5%8E%BB24%E5%B0%8F%E6%97%B6.md)  ·  [🇬🇧 English · AI Daily Briefing | GPT-6.3 Astra Begins Rolling Out and Meta Tests Long-Horizon Agents](ai-news/en/2026-12-12-ai-news-daily.md)
@@ -696,7 +697,6 @@
 - **2026-12-04** — [🇨🇳 中文 · AI 热点日报｜开放模型与智能体评测](ai-news/zh/2026-12-04-AI%E5%9C%88%E8%BF%87%E5%8E%BB24%E5%B0%8F%E6%97%B6.md)  ·  [🇬🇧 English · AI News Digest | Open Models and Agent Evaluation](ai-news/en/2026-12-04-ai-news-daily.md)
 - **2026-12-03** — [🇨🇳 中文 · AI 热点日报｜Gemini 4 Live 开始推送，Mistral 上线内容标记](ai-news/zh/2026-12-03-AI%E5%9C%88%E8%BF%87%E5%8E%BB24%E5%B0%8F%E6%97%B6.md)  ·  [🇬🇧 English · AI News Digest | Gemini 4 Live Begins Rolling Out and Mistral Adds Content Marking](ai-news/en/2026-12-03-ai-news-daily.md)
 - **2026-12-02** — [🇨🇳 中文 · AI 热点日报｜开放权重模型、推理成本与数据去向](ai-news/zh/2026-12-02-AI%E5%9C%88%E8%BF%87%E5%8E%BB24%E5%B0%8F%E6%97%B6.md)  ·  [🇬🇧 English · AI News Digest | Open Weights, Inference Costs, and What Happens to User Data](ai-news/en/2026-12-02-ai-news-daily.md)
-- **2026-12-01** — [🇨🇳 中文 · AI 热点日报｜多模态模型、代码审查与前沿 AI 治理](ai-news/zh/2026-12-01-AI%E5%9C%88%E8%BF%87%E5%8E%BB24%E5%B0%8F%E6%97%B6.md)  ·  [🇬🇧 English · AI News Digest | Multimodal Models, Code Review, and Frontier AI Governance](ai-news/en/2026-12-01-ai-news-daily.md)
 
 ---
 
