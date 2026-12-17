@@ -9,6 +9,7 @@ All English editions, ordered by publication date from newest to oldest.
 
 ## 2026-12
 
+- 2026-12-17 · [A Quote With Two Endings](./2026-12-17-a-quote-with-two-endings.md)
 - 2026-12-16 · [Will the Warning Leave You Time to Fix It?](./2026-12-16-time-left-to-fix-it.md)
 - 2026-12-15 · [Give the Drill Its Own Clock](./2026-12-15-give-the-drill-its-own-clock.md)
 - 2026-12-14 · [Who Pays for Playing It Safe?](./2026-12-14-who-pays-for-playing-it-safe.md)
