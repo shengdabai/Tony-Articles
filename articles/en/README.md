@@ -9,6 +9,7 @@ All English editions, ordered by publication date from newest to oldest.
 
 ## 2026-12
 
+- 2026-12-19 · [Put the AI on the Listener’s Screen](./2026-12-19-put-ai-on-the-listeners-screen.md)
 - 2026-12-18 · [Quiet Hours Need a Reply Time](./2026-12-18-quiet-hours-need-a-reply-time.md)
 - 2026-12-17 · [A Quote With Two Endings](./2026-12-17-a-quote-with-two-endings.md)
 - 2026-12-16 · [Will the Warning Leave You Time to Fix It?](./2026-12-16-time-left-to-fix-it.md)
