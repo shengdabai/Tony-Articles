@@ -687,6 +687,7 @@
 > 每天中午 12:00 自动整理过去 24 小时 AI 圈最值得关心的 6-8 条精选,面向 AI 工具、Agent、独立开发和自我进化系统,中英双语。
 > Curated daily at 12:00 — the 6-8 most signal-rich items from the past 24 hours of AI, with a focus on AI tooling, agents, independent builders, and self-evolving systems.
 
+- **2026-12-19** — [🇨🇳 中文 · AI 热点日报｜Gemini Helium 全球推送，ChatGPT 语音加入实时视频](ai-news/zh/2026-12-19-AI%E5%9C%88%E8%BF%87%E5%8E%BB24%E5%B0%8F%E6%97%B6.md)  ·  [🇬🇧 English · AI Daily Digest | Gemini Helium begins its global rollout, and ChatGPT voice adds live video](ai-news/en/2026-12-19-ai-news-daily.md)
 - **2026-12-18** — [🇨🇳 中文 · AI 热点日报｜Gemini 和解、Mistral 5 预览与实时创作](ai-news/zh/2026-12-18-AI%E5%9C%88%E8%BF%87%E5%8E%BB24%E5%B0%8F%E6%97%B6.md)  ·  [🇬🇧 English · AI Daily Digest | Gemini settlement, Mistral 5 previews, and real-time creation](ai-news/en/2026-12-18-ai-news-daily.md)
 - **2026-12-17** — [🇨🇳 中文 · AI 热点日报｜视频创作、实时对话与安全验证](ai-news/zh/2026-12-17-AI%E5%9C%88%E8%BF%87%E5%8E%BB24%E5%B0%8F%E6%97%B6.md)  ·  [🇬🇧 English · AI News Digest | Video Creation, Live Conversation, and Safety Verification](ai-news/en/2026-12-17-ai-news-daily.md)
 - **2026-12-16** — [🇨🇳 中文 · AI 热点日报｜语音操控 Mac、邮件智能体与企业用量分化](ai-news/zh/2026-12-16-AI%E5%9C%88%E8%BF%87%E5%8E%BB24%E5%B0%8F%E6%97%B6.md)  ·  [🇬🇧 English · AI News Digest | Voice Control on Mac, Email Agents, and the Enterprise Usage Gap](ai-news/en/2026-12-16-ai-news-daily.md)
@@ -700,7 +701,6 @@
 - **2026-12-08** — [🇨🇳 中文 · AI 热点日报｜编程智能体、百灵开源与百米级天气预报](ai-news/zh/2026-12-08-AI%E5%9C%88%E8%BF%87%E5%8E%BB24%E5%B0%8F%E6%97%B6.md)  ·  [🇬🇧 English · AI News Digest | Coding Agents, an Open Model, and 100-Meter Weather Forecasts](ai-news/en/2026-12-08-ai-news-daily.md)
 - **2026-12-07** — [🇨🇳 中文 · AI 热点日报｜编码成本、音乐分成与数学证明](ai-news/zh/2026-12-07-AI%E5%9C%88%E8%BF%87%E5%8E%BB24%E5%B0%8F%E6%97%B6.md)  ·  [🇬🇧 English · AI News Digest | Coding Costs, Music Royalties, and Mathematical Proof](ai-news/en/2026-12-07-ai-news-daily.md)
 - **2026-12-06** — [🇨🇳 中文 · AI 热点日报｜密码学迁移、音乐分成与智能体工具](ai-news/zh/2026-12-06-AI%E5%9C%88%E8%BF%87%E5%8E%BB24%E5%B0%8F%E6%97%B6.md)  ·  [🇬🇧 English · AI News Digest | Cryptography, Music Payouts, and Agent Tools](ai-news/en/2026-12-06-ai-news-daily.md)
-- **2026-12-05** — [🇨🇳 中文 · AI 热点日报｜模型发布、本地工作流与政府采购](ai-news/zh/2026-12-05-AI%E5%9C%88%E8%BF%87%E5%8E%BB24%E5%B0%8F%E6%97%B6.md)  ·  [🇬🇧 English · AI Daily Digest | Model Releases, Desktop Workflows, and Government Procurement](ai-news/en/2026-12-05-ai-news-daily.md)
 
 ---
 
