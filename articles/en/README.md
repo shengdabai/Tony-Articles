@@ -9,6 +9,7 @@ All English editions, ordered by publication date from newest to oldest.
 
 ## 2026-12
 
+- 2026-12-21 · [Give the New Tool a Chance to Win](./2026-12-21-give-the-new-tool-a-chance-to-win.md)
 - 2026-12-20 · [The Person Who Has to Clear the Snow](./2026-12-20-the-person-who-clears-the-snow.md)
 - 2026-12-19 · [Put the AI on the Listener’s Screen](./2026-12-19-put-ai-on-the-listeners-screen.md)
 - 2026-12-18 · [Quiet Hours Need a Reply Time](./2026-12-18-quiet-hours-need-a-reply-time.md)
