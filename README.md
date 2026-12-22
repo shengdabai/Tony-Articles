@@ -689,6 +689,7 @@
 > 每天中午 12:00 自动整理过去 24 小时 AI 圈最值得关心的 6-8 条精选,面向 AI 工具、Agent、独立开发和自我进化系统,中英双语。
 > Curated daily at 12:00 — the 6-8 most signal-rich items from the past 24 hours of AI, with a focus on AI tooling, agents, independent builders, and self-evolving systems.
 
+- **2026-12-22** — [🇨🇳 中文 · AI 热点日报｜Claude 5.6 上线，GPT-Ada 向合作伙伴开放](ai-news/zh/2026-12-22-AI%E5%9C%88%E8%BF%87%E5%8E%BB24%E5%B0%8F%E6%97%B6.md)  ·  [🇬🇧 English · AI News Digest | Claude 5.6 rolls out and OpenAI opens GPT-Ada to partners](ai-news/en/2026-12-22-ai-news-daily.md)
 - **2026-12-21** — [🇨🇳 中文 · AI 热点日报｜Claude 预训练研究限制、Bun 1.5 与多语种语音排名](ai-news/zh/2026-12-21-AI%E5%9C%88%E8%BF%87%E5%8E%BB24%E5%B0%8F%E6%97%B6.md)  ·  [🇬🇧 English · AI News Digest | Claude Research Limits, Bun 1.5, and Multilingual Voice Rankings](ai-news/en/2026-12-21-ai-news-daily.md)
 - **2026-12-20** — [🇨🇳 中文 · AI 热点日报｜智能体的决策、审批与监督](ai-news/zh/2026-12-20-AI%E5%9C%88%E8%BF%87%E5%8E%BB24%E5%B0%8F%E6%97%B6.md)  ·  [🇬🇧 English · AI News Digest | Agent Decisions, Approval, and Oversight](ai-news/en/2026-12-20-ai-news-daily.md)
 - **2026-12-19** — [🇨🇳 中文 · AI 热点日报｜Gemini Helium 全球推送，ChatGPT 语音加入实时视频](ai-news/zh/2026-12-19-AI%E5%9C%88%E8%BF%87%E5%8E%BB24%E5%B0%8F%E6%97%B6.md)  ·  [🇬🇧 English · AI Daily Digest | Gemini Helium begins its global rollout, and ChatGPT voice adds live video](ai-news/en/2026-12-19-ai-news-daily.md)
@@ -702,7 +703,6 @@
 - **2026-12-11** — [🇨🇳 中文 · AI 热点日报｜Gemini 眼镜开售，英国法院裁定模型权重案](ai-news/zh/2026-12-11-AI%E5%9C%88%E8%BF%87%E5%8E%BB24%E5%B0%8F%E6%97%B6.md)  ·  [🇬🇧 English · AI Daily Digest | Gemini glasses go on sale and UK court rules on model weights](ai-news/en/2026-12-11-ai-news-daily.md)
 - **2026-12-10** — [🇨🇳 中文 · AI 热点日报｜Gemini 4 编程试点、Midjourney V9 与数据中心用水](ai-news/zh/2026-12-10-AI%E5%9C%88%E8%BF%87%E5%8E%BB24%E5%B0%8F%E6%97%B6.md)  ·  [🇬🇧 English · AI News Digest | Gemini 4 coding pilot, Midjourney V9, and data center water use](ai-news/en/2026-12-10-ai-news-daily.md)
 - **2026-12-09** — [🇨🇳 中文 · AI 热点日报｜谷歌推出 Nano Banana 3，开发工具比拼任务成本](ai-news/zh/2026-12-09-AI%E5%9C%88%E8%BF%87%E5%8E%BB24%E5%B0%8F%E6%97%B6.md)  ·  [🇬🇧 English · AI Daily Digest | Google launches Nano Banana 3 as developer tools compete on cost per task](ai-news/en/2026-12-09-ai-news-daily.md)
-- **2026-12-08** — [🇨🇳 中文 · AI 热点日报｜编程智能体、百灵开源与百米级天气预报](ai-news/zh/2026-12-08-AI%E5%9C%88%E8%BF%87%E5%8E%BB24%E5%B0%8F%E6%97%B6.md)  ·  [🇬🇧 English · AI News Digest | Coding Agents, an Open Model, and 100-Meter Weather Forecasts](ai-news/en/2026-12-08-ai-news-daily.md)
 
 ---
 
