@@ -9,6 +9,7 @@ All English editions, ordered by publication date from newest to oldest.
 
 ## 2026-12
 
+- 2026-12-22 · [Old-Version Users Can Be in the Trial, Too](./2026-12-22-old-version-users-can-be-in-the-trial.md)
 - 2026-12-21 · [Give the New Tool a Chance to Win](./2026-12-21-give-the-new-tool-a-chance-to-win.md)
 - 2026-12-20 · [The Person Who Has to Clear the Snow](./2026-12-20-the-person-who-clears-the-snow.md)
 - 2026-12-19 · [Put the AI on the Listener’s Screen](./2026-12-19-put-ai-on-the-listeners-screen.md)

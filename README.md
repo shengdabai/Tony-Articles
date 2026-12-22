@@ -6,7 +6,7 @@
 
 [![Last commit](https://img.shields.io/github/last-commit/shengdabai/Tony-Articles?style=flat-square&label=%E6%9C%80%E8%BF%91%E6%9B%B4%E6%96%B0%20last%20commit)](https://github.com/shengdabai/Tony-Articles/commits/main) [![Stars](https://img.shields.io/github/stars/shengdabai/Tony-Articles?style=social)](https://github.com/shengdabai/Tony-Articles/stargazers) [![Follow @shengdabai](https://img.shields.io/github/followers/shengdabai?style=social&label=Follow%20%40shengdabai)](https://github.com/shengdabai)
 
-[![每日更新 / Daily](https://img.shields.io/badge/更新-每日中午%2012%3A00-brightgreen?style=flat-square)](#-全部文章--all-articles) [![中英双语 / Bilingual](https://img.shields.io/badge/语言-中文%20%2F%20English-blue?style=flat-square)](#-中文阅读) [![知识花园 / Garden](https://img.shields.io/badge/Knowledge%20Garden-notes.zturnsgo.com-orange?style=flat-square)](https://notes.zturnsgo.com/) [![文章 / Articles](https://img.shields.io/badge/文章-662%20篇-lightgrey?style=flat-square)](#-全部文章--all-articles)
+[![每日更新 / Daily](https://img.shields.io/badge/更新-每日中午%2012%3A00-brightgreen?style=flat-square)](#-全部文章--all-articles) [![中英双语 / Bilingual](https://img.shields.io/badge/语言-中文%20%2F%20English-blue?style=flat-square)](#-中文阅读) [![知识花园 / Garden](https://img.shields.io/badge/Knowledge%20Garden-notes.zturnsgo.com-orange?style=flat-square)](https://notes.zturnsgo.com/) [![文章 / Articles](https://img.shields.io/badge/文章-663%20篇-lightgrey?style=flat-square)](#-全部文章--all-articles)
 
 **[🇨🇳 中文文章（由近到远）](articles/zh/README.md)** ｜ **[🇬🇧 English Articles (Newest First)](articles/en/README.md)** ｜ **[📚 全部双语文章](#-全部文章--all-articles)** ｜ **[🌐 知识花园 Garden](https://notes.zturnsgo.com/)**
 
@@ -19,6 +19,7 @@
 > 中文版与英文版均按发布日期由近到远排列。2021–2024 年旧文已补齐英文重写版。
 > Both language editions are ordered newest to oldest. The 2021–2024 archive now includes English re-creations.
 
+- **2026-12-22** — [🇨🇳 中文 · 旧版用户也可能在试用里](articles/zh/2026-12-22-%E6%97%A7%E7%89%88%E7%94%A8%E6%88%B7%E4%B9%9F%E5%8F%AF%E8%83%BD%E5%9C%A8%E8%AF%95%E7%94%A8%E9%87%8C.md)  ·  [🇬🇧 English · Old-Version Users Can Be in the Trial, Too](articles/en/2026-12-22-old-version-users-can-be-in-the-trial.md)
 - **2026-12-21** — [🇨🇳 中文 · 给新工具留一点赢的机会](articles/zh/2026-12-21-%E7%BB%99%E6%96%B0%E5%B7%A5%E5%85%B7%E7%95%99%E4%B8%80%E7%82%B9%E8%B5%A2%E7%9A%84%E6%9C%BA%E4%BC%9A.md)  ·  [🇬🇧 English · Give the New Tool a Chance to Win](articles/en/2026-12-21-give-the-new-tool-a-chance-to-win.md)
 - **2026-12-20** — [🇨🇳 中文 · 铲雪的人有自己的问题](articles/zh/2026-12-20-%E9%93%B2%E9%9B%AA%E7%9A%84%E4%BA%BA%E6%9C%89%E8%87%AA%E5%B7%B1%E7%9A%84%E9%97%AE%E9%A2%98.md)  ·  [🇬🇧 English · The Person Who Has to Clear the Snow](articles/en/2026-12-20-the-person-who-clears-the-snow.md)
 - **2026-12-19** — [🇨🇳 中文 · AI 在听众的屏幕上](articles/zh/2026-12-19-AI%20%E5%9C%A8%E5%90%AC%E4%BC%97%E7%9A%84%E5%B1%8F%E5%B9%95%E4%B8%8A.md)  ·  [🇬🇧 English · Put the AI on the Listener’s Screen](articles/en/2026-12-19-put-ai-on-the-listeners-screen.md)
@@ -769,7 +770,7 @@
 - 👀 点 **Watch → Custom → Releases**(我会定期发月度精选 Release)
 - 💬 在 [Issues](https://github.com/shengdabai/Tony-Articles/issues) 里告诉我你想看什么主题
 - 🌐 逛我的[**知识花园**](https://notes.zturnsgo.com/),看原始笔记
-- 📚 按时间翻阅[全部中文文章](articles/zh/README.md)，共 662 篇
+- 📚 按时间翻阅[全部中文文章](articles/zh/README.md)，共 663 篇
 
 ### 同系列仓库 · 一起逛逛
 
@@ -841,7 +842,7 @@ The whole pipeline runs automatically once a day at noon (China time), and pushe
 - 👀 Watch → Custom → **Releases** (monthly best-of as Releases)
 - 💬 [Open an Issue](https://github.com/shengdabai/Tony-Articles/issues) to suggest a topic
 - 🌐 Browse my [**Notes Garden**](https://notes.zturnsgo.com/) for the raw material
-- 📚 Browse [all English articles, newest first](articles/en/README.md) — 662 pieces
+- 📚 Browse [all English articles, newest first](articles/en/README.md) — 663 pieces
 
 ### Sibling repos · worth a look
 
@@ -859,7 +860,7 @@ All from the same practice of *doing things in public, with an engineering minds
 
 All pieces now live under `articles/zh/` and `articles/en/`. Every year page is also ordered newest first.
 
-- 📂 **[2026 年文章 · 2026 Articles (210 篇)](archive/2026.md)**
+- 📂 **[2026 年文章 · 2026 Articles (211 篇)](archive/2026.md)**
 - 📂 **[2024 年文章 · 2024 Articles (33 篇)](archive/2024.md)**
 - 📂 **[2023 年文章 · 2023 Articles (150 篇)](archive/2023.md)**
 - 📂 **[2022 年文章 · 2022 Articles (110 篇)](archive/2022.md)**
