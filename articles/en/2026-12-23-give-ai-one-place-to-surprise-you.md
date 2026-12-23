@@ -1,0 +1,69 @@
+# Give AI One Place to Surprise You
+
+> Issue date: 2026-12-23 · [中文](../zh/2026-12-23-%E7%94%A8%20AI%20%E5%86%99%E4%BD%9C%EF%BC%8C%E6%80%8E%E4%B9%88%E6%8C%91%E4%B8%80%E4%B8%AA%E5%80%BC%E5%BE%97%E7%95%99%E4%B8%8B%E7%9A%84%E6%80%AA%E7%82%B9%E5%AD%90.md) | [English](../en/2026-12-23-give-ai-one-place-to-surprise-you.md)
+
+---
+
+What makes a line feel new? You hand AI a paragraph that's giving you trouble and get several versions back. Each has a few good lines. By the end of the paragraph, you still know what the next sentence is going to say. Then there's an awkward line that makes you hesitate before you delete it.
+
+When I want a passage I care about to take a turn I didn't see coming, I ask AI to change one condition I've already put on the page. I write what happens next myself and see whether the line I had in mind still works. I can spot a departure from the draft right away. Writing past it shows me what it costs. A strange idea earns its place when it forces me to rewrite a line I was ready to put down.
+
+Picking a beautiful line is a different job. You can lift it out and read it on its own. To judge a strange idea, you have to read ahead. You're buying the trouble it causes. With any luck, the trouble is interesting.
+
+## Call for help where you are
+
+I've thought about keeping a remote within reach. One press would send AI off to do something while I kept working. That's what I want when I'm revising, too. I still know where I was and why I stopped, so I can ask for just what I need. When an idea comes back, I can set it beside the line I'm stuck on and try writing past it. I still get to decide whether it belongs in the draft and where it goes.
+
+Handing over the whole passage is convenient, especially when you can't say where you got stuck. The version you get back might read smoothly from start to finish. Now you have to judge the whole thing from the beginning, and the hitch you felt halfway through can disappear from view. You might have been writing happily until somebody agreed to do a favor. A rewrite can make the agreement read more smoothly. The part you wanted to look at was how easily the person agreed.
+
+This is one thing a draft gives you. You've already made some decisions, and you can use them as constraints. Who speaks first? How much does the other person know? What does saying this out loud cost? Ask AI to change one of those things and you'll still recognize the scene. With a concrete enough constraint, even a bad suggestion gives you something to examine. It might contradict something the character has already done. Or perhaps you're attached to a line that came out especially well. Those call for different revisions.
+
+## Robin Sloan spent weeks getting to the Tab key
+
+Robin Sloan wrote about an experiment of his own. He trained an early language model on old science fiction stories and wired it into his text editor. He could type as usual and press Tab whenever he wanted the machine to continue. It took a few weeks of tinkering to get there. He describes the first hour with the working tool as deflating. The machine was finally there at the cursor, and what he wanted from it still felt out of reach. [Sloan's account](https://www.robinsloan.com/notes/writing-with-the-machine/)
+
+His enthusiasm came back a little as he spent more time with it. He wanted the occasional suggestion that would make writing harder and stranger, something he might use to get an effect his usual approach couldn't give him. Even then, he wrote that the effects of this version didn't repay the effort it took to use. He'd found a way to work with machine-generated text inside an editor. The writing experience he wanted was still some way off. [Sloan on the aim and limits of the tool](https://www.robinsloan.com/notes/writing-with-the-machine/)
+
+I'm glad he wrote down both parts. You know whether the button works as soon as you hook it up. You find out whether the suggestion is interesting when you try to write past it. When you get a strange line, give it a moment before you smooth it out. The difficulty might be the useful part. The next line you had ready for a character may now belong to someone else.
+
+When I think about how to ask a question, I start with something I could see the person answering do. A vague question lets them get by with a nod. The same thing happens in a draft. Ask AI if the passage is interesting and it's easy to come away with a review. Ask it to change one condition already on the page and see which line would have to change next. Now there's something you can check for yourself.
+
+## See who can speak next
+
+Here's a made-up scene. On moving day a tenant hands the key to the landlord. The landlord takes it and they say goodbye. It all goes smoothly. Ask AI to change only how the landlord responds to the key, keep the move on the same day, and suggest a reason or two. One possibility is that the landlord doesn't take it. The goodbye has to wait. The tenant's hand is still out, and he has to decide whether to put the key down or say something first.
+
+The landlord could be refusing the key purely to make the reader wait for an explanation. Before keeping the idea, I'd write the tenant's next line myself and try out the landlord's reply. The reason can stay hidden for a while. What the two of them do next has to make sense. A landlord who's been putting off a conversation might make the tenant pull his hand back and listen. A landlord who's waiting for him to leave the key by the door might only need to point. The same gesture can produce two scenes. Writing the next line tells me which one I want.
+
+It's like ladling out a spoonful of soup and adding a little vinegar. You can taste what that one ingredient does to the soup you started with. Drafts are trickier. A change that works in the spoonful can carry all the way to the ending. Once the landlord leaves the key in the tenant's hand, you might have to rethink who can get through the door later. That's exactly why I like starting with a small change. When I try it and everything downstream still goes as planned, it's easy to back out.
+
+I used to write about how satisfying it feels to gather material for something you're learning. It's easy to give yourself credit for the gathering. I can picture myself doing the same with strange ideas, saving a pile of them and managing to put none of them in a draft. Once I can make something presentable quickly while learning a craft, I want to know which part still needs practice. In writing, this is the part I want to practice. Take a suggestion I didn't see coming and write out what follows. With half a passage on the page, I'd ask myself which sentence I now have to rewrite.
+
+## There's a case for handing over more
+
+Stephen Marche handed the machine much more work when he made the mystery novella *Death of an Author*. He told Joanna Penn he used ChatGPT to generate blocks of text to detailed specifications, then used Sudowrite to shorten, expand, or reshape them. He also used Cohere to produce imagery and found things he hadn't thought of and considered beautiful. He'd already written novels, and he talked about how well he knew different kinds of prose and how he could tell what to cut when he saw it. [Penn's interview with Marche](https://www.thecreativepenn.com/2023/05/12/intentionality-beauty-and-authorship-co-writing-with-ai-with-stephen-marche/)
+
+I believe that process can produce things the writer didn't anticipate. Marche's example also narrows the advice I'd give. When you know your material well enough to pull apart a large block of generated prose and put the pieces back together, go ahead and ask for more. Sometimes you're still finding your direction and a draft from outside gives you somewhere to start. I'd narrow the request once you've got hold of something worth pursuing and want help opening up the choice in front of you.
+
+Sometimes the job is to get a clear message out on time. In their 2023 working paper, Shakked Noy and Whitney Zhang had college-educated professionals sit down to complete short, self-contained assignments drawn from their own jobs. On the second task, the group randomly assigned access to ChatGPT finished faster and scored higher on average than the control group. Evaluators also graded raw ChatGPT drafts, and the researchers found no evidence that the group's submissions scored higher on average than those unedited drafts. Once you've settled what a routine work email needs to say, you can ask AI to draft it and check it against the facts you have. [Noy and Zhang's working paper](https://economics.mit.edu/sites/default/files/inline-files/Noy_Zhang_1.pdf)
+
+Getting a clear message out quickly and finding a line worth following in a piece you care about are both worthwhile. On a piece I care about, I'll spend a little longer writing the difficult next sentence. That's when I find out what I took for granted. Of course the landlord takes the key. I barely had to think about it. Write a landlord who leaves the key where it is, and the decision I'd skipped comes back.
+
+## Change one thing alone. Open another route together.
+
+When you're writing nonfiction on your own, you may already have a draft and details you observed firsthand. Pick an explanation that seemed to write itself. Give AI the material and ask for another explanation of the same detail, with any conjecture marked. Go back to the material when the suggestion comes in and see whether it had to invent an event to make the explanation work. Keep a possibility the material supports and rewrite a later sentence where you sounded too sure. When both explanations fit and the material can't settle the matter, state the detail you can verify and leave the cause open. Sometimes all you get from the revision is a more honest sentence.
+
+An AI idea can help when you're starting from scratch. In an online experiment by Anil Doshi and Oliver Hauser, each participant wrote one eight-sentence story. Random assignment gave writers no AI ideas, the option to request one, or the option to request up to five. Independent readers rated stories from writers offered AI ideas higher for novelty and usefulness, especially when writers had scored lower on a prewriting creativity test. Usefulness covered audience fit and whether the story could be developed for publication. Writers' own ratings showed no significant group differences on either measure. The researchers also calculated that in both groups offered AI ideas, stories came closer to the average of the other stories in their group. [Doshi and Hauser's paper](https://www.rivista.ai/wp-content/uploads/2025/05/sciadv.adn5290.pdf)
+
+When people write together, I'd also watch what happens as ideas pass from one person to the next. Doshi and Hauser collected finished stories. Joshua Ashkinaze and colleagues collected ideas for unusual uses of everyday objects. Participants read examples before offering a use of their own, and earlier answers became examples for later participants. Submissions were more varied overall in both groups that saw more AI examples than in the group that saw only human examples. Among those who saw fewer AI examples, only the group whose examples weren't labeled as AI showed a gain over the control, and it was smaller. The researchers used a model to score individual ideas for originality and found no significant differences across groups. [Ashkinaze and colleagues' experiment](https://arxiv.org/html/2401.13481v3)
+
+When everyone brings an idea to a joint draft but the discussion settles on revising one version, I'd bring those first ideas back. I'd ask AI for one change to one approach that someone could try in a short passage. Anyone interested can write one and share it. The studies remind me that several good passages can all be tackling the same problem. I'd judge the setup by the problems people actually take on. In the key scene, one passage might follow what the landlord leaves unsaid, another who can still get through the door. When all that changes is the tone, I'd go back to what a collaborator first wanted to write. That's where I'd be likelier to find a choice we missed.
+
+The next time an awkward line catches my eye, I'll move my cursor to the end of it. Even with the rest of the passage drafted, I can start a fresh line and see what comes out. When a sentence I never planned suddenly has to be said, I'll leave the strange suggestion where it is a little longer.
+
+## References
+
+- Robin Sloan, 2016. How he built the autocomplete tool, what disappointed him, and what he wanted from it as a writer. [Writing with the machine](https://www.robinsloan.com/notes/writing-with-the-machine/)
+- Joanna Penn interviews Stephen Marche, 2023. The tools he used to create a mystery novella and his account of the choices he made. [Intentionality, Beauty, and Authorship. Co-Writing With AI With Stephen Marche](https://www.thecreativepenn.com/2023/05/12/intentionality-beauty-and-authorship-co-writing-with-ai-with-stephen-marche/)
+- Shakked Noy and Whitney Zhang, 2023 working paper. Time, grades, and comparisons of finished work on short professional writing assignments. [Experimental Evidence on the Productivity Effects of Generative Artificial Intelligence](https://economics.mit.edu/sites/default/files/inline-files/Noy_Zhang_1.pdf)
+- Anil Doshi and Oliver Hauser, 2024. Reader ratings, writer self-ratings, and within-condition similarity in eight-sentence stories. [Generative AI enhances individual creativity but reduces the collective diversity of novel content](https://www.rivista.ai/wp-content/uploads/2025/05/sciadv.adn5290.pdf)
+- Joshua Ashkinaze and colleagues, 2025. Diversity and originality ratings in an experiment on unusual uses for everyday objects. [How AI Ideas Affect the Creativity, Diversity, and Evolution of Human Ideas](https://arxiv.org/html/2401.13481v3)
