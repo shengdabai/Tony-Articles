@@ -9,6 +9,7 @@ All English editions, ordered by publication date from newest to oldest.
 
 ## 2026-12
 
+- 2026-12-24 · [Before You Let AI Pick Your Next Course](./2026-12-24-what-a-course-completion-rate-can-tell-you.md)
 - 2026-12-23 · [Give AI One Place to Surprise You](./2026-12-23-give-ai-one-place-to-surprise-you.md)
 - 2026-12-22 · [Old-Version Users Can Be in the Trial, Too](./2026-12-22-old-version-users-can-be-in-the-trial.md)
 - 2026-12-21 · [Give the New Tool a Chance to Win](./2026-12-21-give-the-new-tool-a-chance-to-win.md)
