@@ -9,6 +9,7 @@ All English editions, ordered by publication date from newest to oldest.
 
 ## 2026-12
 
+- 2026-12-26 · [When AI Helps You Reply, Can Anyone Tell Where You’re Wrong?](./2026-12-26-can-someone-disagree-with-your-ai-written-reply.md)
 - 2026-12-25 · [Before You Build an AI Button, Borrow One](./2026-12-25-borrow-a-button-before-you-build-one.md)
 - 2026-12-24 · [Before You Let AI Pick Your Next Course](./2026-12-24-what-a-course-completion-rate-can-tell-you.md)
 - 2026-12-23 · [Give AI One Place to Surprise You](./2026-12-23-give-ai-one-place-to-surprise-you.md)
