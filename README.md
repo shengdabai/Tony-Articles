@@ -694,6 +694,7 @@
 > 每天中午 12:00 自动整理过去 24 小时 AI 圈最值得关心的 6-8 条精选,面向 AI 工具、Agent、独立开发和自我进化系统,中英双语。
 > Curated daily at 12:00 — the 6-8 most signal-rich items from the past 24 hours of AI, with a focus on AI tooling, agents, independent builders, and self-evolving systems.
 
+- **2026-12-26** — [🇨🇳 中文 · AI 热点日报｜问诊建议能否经得起质疑，智能体能否落实会议决定](ai-news/zh/2026-12-26-AI%E5%9C%88%E8%BF%87%E5%8E%BB24%E5%B0%8F%E6%97%B6.md)  ·  [🇬🇧 English · AI Daily Digest | Medical advice under challenge and the gap between meetings and finished work](ai-news/en/2026-12-26-ai-news-daily.md)
 - **2026-12-25** — [🇨🇳 中文 · AI 热点日报｜语音模型的成本与延迟，编码智能体的验收难题](ai-news/zh/2026-12-25-AI%E5%9C%88%E8%BF%87%E5%8E%BB24%E5%B0%8F%E6%97%B6.md)  ·  [🇬🇧 English · AI Daily News | Voice costs, response times and the challenge of checking coding agents’ work](ai-news/en/2026-12-25-ai-news-daily.md)
 - **2026-12-24** — [🇨🇳 中文 · AI 热点日报｜视频生成、模型部署与智能体监督](ai-news/zh/2026-12-24-AI%E5%9C%88%E8%BF%87%E5%8E%BB24%E5%B0%8F%E6%97%B6.md)  ·  [🇬🇧 English · AI News Digest | Video Generation, Model Deployment, and Agent Oversight](ai-news/en/2026-12-24-ai-news-daily.md)
 - **2026-12-23** — [🇨🇳 中文 · AI 热点日报｜智能体监督、推理成本与 GPT-Ada 预览](ai-news/zh/2026-12-23-AI%E5%9C%88%E8%BF%87%E5%8E%BB24%E5%B0%8F%E6%97%B6.md)  ·  [🇬🇧 English · AI News Digest | Agent Oversight, Inference Costs, and the GPT-Ada Preview](ai-news/en/2026-12-23-ai-news-daily.md)
@@ -707,7 +708,6 @@
 - **2026-12-15** — [🇨🇳 中文 · AI 热点日报｜千问接入 Siri，ChatGPT 合并 Chat 与 Work](ai-news/zh/2026-12-15-AI%E5%9C%88%E8%BF%87%E5%8E%BB24%E5%B0%8F%E6%97%B6.md)  ·  [🇬🇧 English · AI News Digest | Qwen comes to Siri as ChatGPT merges Chat and Work](ai-news/en/2026-12-15-ai-news-daily.md)
 - **2026-12-14** — [🇨🇳 中文 · AI 热点日报｜视频生成、长上下文与工具可靠性](ai-news/zh/2026-12-14-AI%E5%9C%88%E8%BF%87%E5%8E%BB24%E5%B0%8F%E6%97%B6.md)  ·  [🇬🇧 English · AI Daily Digest | Video Generation, Long Context, and Tool Reliability](ai-news/en/2026-12-14-ai-news-daily.md)
 - **2026-12-13** — [🇨🇳 中文 · AI 热点日报｜GPT-6.3 Astra、智能体榜单与 Claude Code 教学模式](ai-news/zh/2026-12-13-AI%E5%9C%88%E8%BF%87%E5%8E%BB24%E5%B0%8F%E6%97%B6.md)  ·  [🇬🇧 English · AI News Digest | GPT-6.3 Astra, Agent Rankings, and Hands-On Coding](ai-news/en/2026-12-13-ai-news-daily.md)
-- **2026-12-12** — [🇨🇳 中文 · AI 热点日报｜GPT-6.3 Astra 开始推送，Meta 发布长周期智能体评测](ai-news/zh/2026-12-12-AI%E5%9C%88%E8%BF%87%E5%8E%BB24%E5%B0%8F%E6%97%B6.md)  ·  [🇬🇧 English · AI Daily Briefing | GPT-6.3 Astra Begins Rolling Out and Meta Tests Long-Horizon Agents](ai-news/en/2026-12-12-ai-news-daily.md)
 
 ---
 
