@@ -9,6 +9,7 @@ All English editions, ordered by publication date from newest to oldest.
 
 ## 2026-12
 
+- 2026-12-27 · [When AI Tidies Up Your Study Notes, Keep the Part Where You Guessed Wrong](./2026-12-27-keep-the-first-guess-in-your-study-notes.md)
 - 2026-12-26 · [When AI Helps You Reply, Can Anyone Tell Where You’re Wrong?](./2026-12-26-can-someone-disagree-with-your-ai-written-reply.md)
 - 2026-12-25 · [Before You Build an AI Button, Borrow One](./2026-12-25-borrow-a-button-before-you-build-one.md)
 - 2026-12-24 · [Before You Let AI Pick Your Next Course](./2026-12-24-what-a-course-completion-rate-can-tell-you.md)
