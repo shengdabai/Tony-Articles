@@ -696,6 +696,7 @@
 > 每天中午 12:00 自动整理过去 24 小时 AI 圈最值得关心的 6-8 条精选,面向 AI 工具、Agent、独立开发和自我进化系统,中英双语。
 > Curated daily at 12:00 — the 6-8 most signal-rich items from the past 24 hours of AI, with a focus on AI tooling, agents, independent builders, and self-evolving systems.
 
+- **2026-12-28** — [🇨🇳 中文 · AI 热点日报｜中国人工智能法草案首次审议，三星调整员工技能评价](ai-news/zh/2026-12-28-AI%E5%9C%88%E8%BF%87%E5%8E%BB24%E5%B0%8F%E6%97%B6.md)  ·  [🇬🇧 English · AI Daily Briefing | China’s draft AI law gets a first review, and Samsung changes how it assesses employee skills](ai-news/en/2026-12-28-ai-news-daily.md)
 - **2026-12-27** — [🇨🇳 中文 · AI 热点日报｜应用部署与模型路由更新，医疗建议经受多轮追问](ai-news/zh/2026-12-27-AI%E5%9C%88%E8%BF%87%E5%8E%BB24%E5%B0%8F%E6%97%B6.md)  ·  [🇬🇧 English · Daily AI Briefing | Cloud deployment, model routing and the safety of medical advice under pressure](ai-news/en/2026-12-27-ai-news-daily.md)
 - **2026-12-26** — [🇨🇳 中文 · AI 热点日报｜问诊建议能否经得起质疑，智能体能否落实会议决定](ai-news/zh/2026-12-26-AI%E5%9C%88%E8%BF%87%E5%8E%BB24%E5%B0%8F%E6%97%B6.md)  ·  [🇬🇧 English · AI Daily Digest | Medical advice under challenge and the gap between meetings and finished work](ai-news/en/2026-12-26-ai-news-daily.md)
 - **2026-12-25** — [🇨🇳 中文 · AI 热点日报｜语音模型的成本与延迟，编码智能体的验收难题](ai-news/zh/2026-12-25-AI%E5%9C%88%E8%BF%87%E5%8E%BB24%E5%B0%8F%E6%97%B6.md)  ·  [🇬🇧 English · AI Daily News | Voice costs, response times and the challenge of checking coding agents’ work](ai-news/en/2026-12-25-ai-news-daily.md)
@@ -709,7 +710,6 @@
 - **2026-12-17** — [🇨🇳 中文 · AI 热点日报｜视频创作、实时对话与安全验证](ai-news/zh/2026-12-17-AI%E5%9C%88%E8%BF%87%E5%8E%BB24%E5%B0%8F%E6%97%B6.md)  ·  [🇬🇧 English · AI News Digest | Video Creation, Live Conversation, and Safety Verification](ai-news/en/2026-12-17-ai-news-daily.md)
 - **2026-12-16** — [🇨🇳 中文 · AI 热点日报｜语音操控 Mac、邮件智能体与企业用量分化](ai-news/zh/2026-12-16-AI%E5%9C%88%E8%BF%87%E5%8E%BB24%E5%B0%8F%E6%97%B6.md)  ·  [🇬🇧 English · AI News Digest | Voice Control on Mac, Email Agents, and the Enterprise Usage Gap](ai-news/en/2026-12-16-ai-news-daily.md)
 - **2026-12-15** — [🇨🇳 中文 · AI 热点日报｜千问接入 Siri，ChatGPT 合并 Chat 与 Work](ai-news/zh/2026-12-15-AI%E5%9C%88%E8%BF%87%E5%8E%BB24%E5%B0%8F%E6%97%B6.md)  ·  [🇬🇧 English · AI News Digest | Qwen comes to Siri as ChatGPT merges Chat and Work](ai-news/en/2026-12-15-ai-news-daily.md)
-- **2026-12-14** — [🇨🇳 中文 · AI 热点日报｜视频生成、长上下文与工具可靠性](ai-news/zh/2026-12-14-AI%E5%9C%88%E8%BF%87%E5%8E%BB24%E5%B0%8F%E6%97%B6.md)  ·  [🇬🇧 English · AI Daily Digest | Video Generation, Long Context, and Tool Reliability](ai-news/en/2026-12-14-ai-news-daily.md)
 
 ---
 
