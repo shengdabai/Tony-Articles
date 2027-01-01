@@ -9,6 +9,7 @@ All English editions, ordered by publication date from newest to oldest.
 
 ## 2026-12
 
+- 2026-12-29 · [If I Put AI on an Old Phone, I'd Start With a “Say That Again” Button](./2026-12-29-an-old-phone-and-a-say-that-again-button.md)
 - 2026-12-28 · [AI Can Finish Your Draft. Where Do You Pick Up Tomorrow?](./2026-12-28-where-to-pick-up-your-draft-tomorrow.md)
 - 2026-12-27 · [When AI Tidies Up Your Study Notes, Keep the Part Where You Guessed Wrong](./2026-12-27-keep-the-first-guess-in-your-study-notes.md)
 - 2026-12-26 · [When AI Helps You Reply, Can Anyone Tell Where You’re Wrong?](./2026-12-26-can-someone-disagree-with-your-ai-written-reply.md)
