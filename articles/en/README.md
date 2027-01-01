@@ -7,6 +7,10 @@ All English editions, ordered by publication date from newest to oldest.
 ---
 
 
+## 2027-01
+
+- 2027-01-01 · [Before You Ask AI to Rank Your To-Do List, Look for Two Ways to Do the Same Job](./2027-01-01-when-two-tasks-are-alternatives.md)
+
 ## 2026-12
 
 - 2026-12-28 · [AI Can Finish Your Draft. Where Do You Pick Up Tomorrow?](./2026-12-28-where-to-pick-up-your-draft-tomorrow.md)
