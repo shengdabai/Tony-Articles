@@ -9,6 +9,7 @@ All English editions, ordered by publication date from newest to oldest.
 
 ## 2026-12
 
+- 2026-12-30 · [AI Wrote the Tests and They All Passed. Try Breaking One Thing.](./2026-12-30-can-your-tests-catch-a-mistake.md)
 - 2026-12-28 · [AI Can Finish Your Draft. Where Do You Pick Up Tomorrow?](./2026-12-28-where-to-pick-up-your-draft-tomorrow.md)
 - 2026-12-27 · [When AI Tidies Up Your Study Notes, Keep the Part Where You Guessed Wrong](./2026-12-27-keep-the-first-guess-in-your-study-notes.md)
 - 2026-12-26 · [When AI Helps You Reply, Can Anyone Tell Where You’re Wrong?](./2026-12-26-can-someone-disagree-with-your-ai-written-reply.md)
