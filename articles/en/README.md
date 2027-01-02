@@ -9,6 +9,7 @@ All English editions, ordered by publication date from newest to oldest.
 
 ## 2027-01
 
+- 2027-01-02 · [What All Three AI Drafts Take for Granted](./2027-01-02-what-all-three-ai-drafts-take-for-granted.md)
 - 2027-01-01 · [Before You Ask AI to Rank Your To-Do List, Look for Two Ways to Do the Same Job](./2027-01-01-when-two-tasks-are-alternatives.md)
 
 ## 2026-12
